@@ -1,0 +1,5 @@
+echo "May the Force be with you"
+echo "I find your lack of faith disturbing"
+echo "I am your father"
+echo "Do or do not. There is no try"
+echo "I've got a bad feeling about this"
